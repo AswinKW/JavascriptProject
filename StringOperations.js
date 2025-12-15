@@ -1,0 +1,15 @@
+let fName = "John";
+let lName = "Leo";
+console.log(fName);
+console.log(lName);
+console.log(fName +" " +lName);
+let fullName = fName +" " + lName;
+console.log("FullName is " + fullName);
+console.log("Length of Fullname is " + fullName.length);
+console.log("First character is " + fullName.charAt(0));
+console.log("Second character is " + fullName.charAt(1));
+console.log("Third character is " + fullName.charAt(2));
+let strlength = fullName.length;
+console.log("Last char in fullname is " + fullName.charAt(strlength-1));
+console.log("Fullname in uppercase is " + fullName.toUpperCase());
+console.log("Fullname in lowercase is " + fullName.toLowerCase());

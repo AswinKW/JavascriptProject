@@ -1,0 +1,11 @@
+let Num1 = 30;
+let Num2 = 45;
+console.log("Before swapping");
+console.log("Num1 is " + Num1);
+console.log("Num2 is " + Num2);
+Num1 = Num1 + Num2;
+Num2 = Num1 - Num2;
+Num1 = Num1 - Num2;
+console.log("After swapping");
+console.log("Num1 is " + Num1);
+console.log("Num2 is " + Num2);

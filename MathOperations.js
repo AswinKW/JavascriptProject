@@ -1,0 +1,13 @@
+console.log(5+10+50);
+let x=5;
+let y=10;
+let sum=x+y;
+let sub=y-x;
+let mul=x*y;
+let div=y/x;
+console.log("Sum is " + sum);
+console.log("Difference is " + sub);
+console.log("Multiplication is " + mul);
+console.log("Division is " + div);
+let rem = 24%5;
+console.log("Remainder is " + rem);
